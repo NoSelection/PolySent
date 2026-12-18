@@ -1,0 +1,22 @@
+# Local environment and downloads
+.venv/
+.cache/
+bin/
+data/
+models/
+.env
+.env.*
+__pycache__/
+.ipynb_checkpoints/
+
+# Generated files and local course materials
+/sentiment.png
+*.srt
+*.wav
+*.mp4
+*.safetensors
+*.pptx
+*.zip
+backups/
+presentation/
+submission/

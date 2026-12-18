@@ -1,0 +1,15 @@
+# Install CUDA PyTorch first as described in README.md.
+accelerate==1.15.0
+datasets==5.1.0
+ipykernel==7.4.0
+jupyterlab==4.6.4
+matplotlib==3.11.2
+numpy==2.5.3
+pandas==3.0.6
+protobuf==7.36.2
+sacrebleu==2.6.0
+sentencepiece==0.2.2
+srt==3.5.3
+torch==2.11.0+cu128
+transformers==5.18.0
+yt-dlp==2026.10.26
