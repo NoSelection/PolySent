@@ -1,6 +1,6 @@
-# Multilingual video sentiment and translation
+# PolySent
 
-**ITEC 562 · Natural Language Processing**
+**Multilingual video sentiment analysis and translation**
 
 [Open the notebook with saved results](pipeline.ipynb) to follow Rita Pierson’s TED talk [*Every kid needs a champion*](https://www.youtube.com/watch?v=SFnMTHhKdkw) from spoken English to bilingual subtitles. Each cue contains the English text, a Turkish translation and a sentiment label.
 
@@ -44,3 +44,7 @@ Run the cells in order. The first run downloads the media, datasets and pretrain
 Open `data/video.mp4` with `data/video.srt` in a subtitle-capable player. The notebook also writes `output.srt` and `sentiment.png` at the repository root.
 
 **Using another video** requires fresh media files. The download cell reuses `data/audio.wav` and `data/video.mp4` by filename, so move existing media aside before changing `video_url`. Seven manual timing corrections and the five subtitle splits are specific to Pierson’s talk. Review those timings and update the sentence examples for a new recording.
+
+## Project background
+
+PolySent began as a term project for ITEC 562, Natural Language Processing.
